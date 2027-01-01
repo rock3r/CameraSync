@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-31T08:07:30Z",
+  "last_updated": "2027-01-01T08:07:15Z",
   "cameras": {
     "GR IV Monochrome": "1.11",
     "GR IV / GR IV HDF": "1.21",
-    "GR IIIx": "1.71",
-    "GR III": "2.21",
+    "GR IIIx": "1.72",
+    "GR III": "2.22",
     "GR II": "3.00"
   }
 }
